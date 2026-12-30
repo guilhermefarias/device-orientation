@@ -1,8 +1,5 @@
 {
 	"name": "device-orientation",
-	"authors": [
-		"Guilherme Farias <guilherme@guiky.com.br>"
-	],
 	"version": "1.2.0",
 	"description": "A simple Polymer element that provides the current device orientation using the Device Orientation API.",
 	"license": "MIT",
